@@ -189,6 +189,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.
 }
 .link:hover { text-decoration-color: var(--violet); color: var(--violet); }
 .project__note { font-size: 1rem; color: var(--muted); font-style: italic; }
+.project__body .btn { align-self: flex-start; }
 
 /* Prints: espaço reservado quando a imagem não existe */
 .shot { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--lilac-soft); }
