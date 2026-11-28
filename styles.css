@@ -246,6 +246,9 @@ a.device:hover .device__url { color: var(--violet); border-color: var(--violet);
 .gallery__item { flex: 1 1 0; min-width: 0; display: flex; }
 .gallery__item--wide { flex-grow: 2.4; }
 .gallery__item > * { flex: 1; }
+/* Link visível embaixo de cada print das LPs */
+.gallery__item--wide { flex-direction: column; gap: 10px; }
+.gallery__item > .link { flex: 0 0 auto; }
 /* Sozinha (Instagram e Black Friday escondidos), a LP não cresce até o tamanho do print principal */
 @media (min-width: 761px) {
   .gallery:not(:has(> .gallery__item:not(.gallery__item--wide):not([hidden]))) > .gallery__item--wide { flex: 0 1 60%; }
